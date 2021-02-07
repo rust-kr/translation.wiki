@@ -12,9 +12,14 @@
 |-|-|
 |app|앱|
 |cli|명령줄|
+|format|포맷|
+|forum|포럼|
 |governance|거버넌스|
 |license|라이선스|
 |moderation|중재|
+|namespace|네임스페이스|
+|repository|저장소|
+|tool|도구|
 |working group|작업 그룹|
 
 그 외 논의가 필요하다고 판단되는 단어가 있다면 제보 바랍니다.
