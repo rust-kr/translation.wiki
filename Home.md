@@ -12,16 +12,24 @@
 
 |단어|번역|
 |-|-|
+|alumni|이전 팀원|
 |app|앱|
 |book|문서|
 |cli|명령줄|
+|editor|편집기|
+|error|오류|
 |format|포맷|
 |forum|포럼|
 |governance|거버넌스|
 |license|라이선스|
+|member|팀원|
 |moderation|중재|
 |namespace|네임스페이스|
+|package|패키지|
+|playground|연습장|
+|reference|참조 문서|
 |repository|저장소|
+|spec|명세|
 |tool|도구|
 |working group|작업 그룹|
 
